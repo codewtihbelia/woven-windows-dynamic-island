@@ -1,0 +1,64 @@
+WOVEN COMPANION — THIRD-PARTY SOFTWARE NOTICES AND ATTRIBUTION
+
+Woven Companion incorporates open-source software components governed by their
+respective licenses. All MIT, ISC, and Apache-2.0 licensed dependencies allow
+commercial distribution provided the notices below are preserved.
+
+================================================================================
+CORE RUNTIME & FRAMEWORK
+================================================================================
+
+1. Tauri (https://tauri.app)
+   License: MIT OR Apache-2.0
+   Copyright (c) The Tauri Programme within The Commons Conservancy
+
+2. Microsoft Edge WebView2 SDK
+   License: Microsoft Edge WebView2 Redistributable Terms
+   (Uses Evergreen WebView2 Runtime installed on Windows 10 / Windows 11)
+
+3. React & React DOM (https://react.dev)
+   License: MIT
+   Copyright (c) Meta Platforms, Inc. and affiliates.
+
+4. Vite (https://vite.dev)
+   License: MIT
+   Copyright (c) Yuxi (Evan) You and Vite contributors
+
+5. Tailwind CSS (https://tailwindcss.com)
+   License: MIT
+   Copyright (c) Tailwind Labs, Inc.
+
+6. Lucide Icons (https://lucide.dev)
+   License: ISC
+   Copyright (c) Lucide Contributors
+
+================================================================================
+RUST DESKTOP SECURITY & CRYPTOGRAPHY CRATES
+================================================================================
+
+7. ed25519-dalek / sha2 (RustCrypto)
+   License: MIT OR Apache-2.0
+   Copyright (c) RustCrypto Developers
+
+8. windows (windows-rs)
+   License: MIT OR Apache-2.0
+   Copyright (c) Microsoft Corporation
+
+9. reqwest / serde / chrono / base64 / hex
+   License: MIT OR Apache-2.0
+
+================================================================================
+OPTIONAL LOCAL AI INTEGRATION
+================================================================================
+
+Woven Companion can communicate over localhost HTTP with user-installed Ollama
+instances (https://ollama.com, MIT License). Neither Ollama binaries nor model
+weights are bundled inside the Woven Companion installer.
+
+================================================================================
+COMMERCIAL TERMS
+================================================================================
+
+Woven Companion application code, branding, 14-day trial entitlement, and
+cloud synchronization services are governed by the Woven Terms of Service and
+Privacy Policy available inside the app or via Woven Tracker (/terms, /privacy).
